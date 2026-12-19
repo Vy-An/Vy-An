@@ -21,8 +21,8 @@
 ---
 
 <table width="100%">
-  <tr>
-    <td width="64%" valign="top">
+<tr>
+<td width="64%" valign="top">
 
 ### ✨ Giới thiệu (About Me)
 
@@ -38,8 +38,8 @@ Xin chào! Mình là **Vỹ An** (`@Vy-An`) — một **Fullstack Web Developer*
 - 🎓 **Học vấn / Khu vực:** ...
 -->
 
-    </td>
-    <td width="36%" valign="top" align="center">
+</td>
+<td width="36%" valign="top" align="center">
 
 ### 📬 Kết nối (Connect)
 
@@ -68,8 +68,8 @@ Luôn sẵn sàng trao đổi về dự án, học hỏi và cơ hội hợp tá
 </a>
 -->
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <br />
@@ -153,8 +153,8 @@ Luôn sẵn sàng trao đổi về dự án, học hỏi và cơ hội hợp tá
       Website thương mại điện tử mô hình Gunpla (HG · RG · MG · PG) xây dựng <b>100% HTML5 &amp; CSS3 thuần</b> — không JavaScript, không framework.
       <br />
       <sub><code>HTML5</code> · <code>CSS3</code> · <code>Responsive UI</code></sub>
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <div align="center">
@@ -169,10 +169,9 @@ Luôn sẵn sàng trao đổi về dự án, học hỏi và cơ hội hợp tá
 
 ### 📊 Hoạt động & Thống kê (GitHub Analytics)
 
-<p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Vy-An&show_icons=true&hide_border=true&bg_color=1a102b&title_color=ff7a59&icon_color=f472b6&text_color=f3e8ff&ring_color=ff7a59" alt="Vy-An GitHub Stats" />
-  &nbsp;&nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vy-An&layout=compact&hide_border=true&bg_color=1a102b&title_color=ff7a59&text_color=f3e8ff" alt="Vy-An Top Languages" />
+<p align="center">
+  <img width="55%" align="top" src="https://github-readme-stats.vercel.app/api?username=Vy-An&show_icons=true&hide_border=true&bg_color=1a102b&title_color=ff7a59&icon_color=f472b6&text_color=f3e8ff&ring_color=ff7a59" alt="Vy-An GitHub Stats" />
+  <img width="42%" align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vy-An&layout=compact&hide_border=true&bg_color=1a102b&title_color=ff7a59&text_color=f3e8ff" alt="Vy-An Top Languages" />
 </p>
 
 <p>
